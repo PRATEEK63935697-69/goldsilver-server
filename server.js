@@ -7,7 +7,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-const PORT = 3000;
+
 const API_KEY = process.env.NEBULA_API_KEY;
 
 const cache = new Map();
